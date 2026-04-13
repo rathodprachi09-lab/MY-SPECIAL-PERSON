@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Best Human ❤️</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #ffe6f0, #fff);
+            font-family: Arial;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ff4d88;
+            font-size: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        #typing {
+            font-size: 18px;
+            color: #333;
+            border-right: 2px solid #ff4d88;
+            display: inline-block;
+            padding-right: 5px;
+        }
+
+        button {
+            background: #ff4d88;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>To The Best Human 💖</h1>
+
+    <div class="card">
+        <p id="typing"></p>
+    </div>
+
+    <div class="card">
+        <h2>Why You Are The Best 🌟</h2>
+        <ul style="list-style:none;">
+            <li>💫 You understand without words</li>
+            <li>💖 You care without expectations</li>
+            <li>🌸 You stay calm in chaos</li>
+            <li>✨ You make people feel safe</li>
+            <li>☺️ You might not show emotions but you care deeply</li>
+            <li>💕 Stayed with me even after I showed you my worst side</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <button onclick="showMessage()">Click for a Secret 💌</button>
+        <p id="msg"></p>
+
+        <!-- Hidden Image -->
+        <img id="Memories" src="photo5.jpeg" width="200"
+             style="display:none; opacity:0; transition:1s;">
+    </div>
+
+    <script>
+        const text = "You are not just a person... You are the kind of soul that makes everything feel calm, safe, and beautiful. You are truly the best human I know ❤️";
+        let index = 0;
+
+        function typeEffect() {
+            if (index < text.length) {
+                document.getElementById("typing").innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeEffect, 40);
+            }
+        }
+
+        window.onload = typeEffect;
+
+        function showMessage() {
+            document.getElementById("msg").innerHTML =
+            "If there’s one person I’m always grateful for… it’s YOU ❤️";
+
+            let img = document.getElementById("Memories");
+            img.style.display = "block";
+
+            setTimeout(() => {
+                img.style.opacity = "1";
+            }, 100);
+        }
+    </script>
+
+</body>
+</html>
